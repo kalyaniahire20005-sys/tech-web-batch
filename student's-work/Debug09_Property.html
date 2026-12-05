@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HomeNest Properties</title>
+</head>
+<body>
+<header>
+  <img src="https://placehold.co/100x50" alt="HomeNest logo">
+  <h1>HomeNest</h1>
+  <nav>
+    <ul>
+      <li><a href="#">Buy</a></li>
+
+      <li><a href="#">Rent</a></li>
+      <li><a href="#">Sell</a></li>
+      <li><a href="#agents">Agents</a></li>
+      <li><a href="#enquiry">Contact</a></li>
+
+    </ul>
+  </nav>
+  
+  <form>
+    <input type="text" name="location" placeholder="Location">
+    <select name="type">
+      <option>Flat</option>
+      <option>House</option>
+      <option>Plot</option>
+    </select>
+    Budget: <input type="range" min="10" max="100" name="budget">
+    <button type="submit">Search</button>
+  </form>
+</header>
+
+<main>
+<section>
+  <h2>Featured Property</h2>
+  <img src="https://placehold.co/700x350">
+  <h3>3 BHK Apartment, College Road</h3>
+  <p><del>Rs. 85 Lakh</del> <ins>Rs. 78 Lakh</ins></p>
+  <h4>Overview</h4>
+  <p>A bright apartment close to schools and markets.</p>
+  <h4>Neighbourhood</h4>
+  <p>Quiet street with a park nearby.</p>
+  <h4>Contact</h4>
+  <p>Call our <abbr title="Real Estate Agent">REA</abbr> today.</p>
+</section>
+
+<section>
+  <h2>Property Details</h2>
+  <table border="1">
+    <tr><th>Bedrooms</th><th>Bathrooms</th><th>Area</th><th>Floor</th><th>Facing</th><th>Age</th><th>Parking</th></tr>
+    <tr><td>3</td><td>2</td><td>1450 sq ft</td><td>4</td><td>East</td><td>2 years</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2>Amenities</h2>
+  <ul>
+    <li>Lift</li><li>Gym</li><li>Garden</li><li>Security</li>
+    <li>Power backup</li><li>Clubhouse</li><li>Swimming pool</li>
+    <li>Children's play area</li>
+  </ul>
+
+<section>
+  <h2>More Listings</h2>
+  <table>
+    <tr>
+      <td><img src="https://placehold.co/180x120" alt="2 BHK flat"><br>Rs. 45 Lakh<br>Gangapur<br><a href="#">View Details</a></td>
+      <td><img src="https://placehold.co/180x120" alt="Villa"><br>Rs. 1.2 Cr<br>Pathardi<br><a href="#">View Details</a></td>
+      <td><img src="https://placehold.co/180x120" alt="Plot"><br>Rs. 30 Lakh<br>Adgaon<br><a href="#">View Details</a></td>
+    </tr>
+    <tr>
+      <td><img src="https://placehold.co/180x120" alt="Studio"><br>Rs. 25 Lakh<br>CBS<br><a href="#">View Details</a></td>
+      <td><img src="https://placehold.co/180x120" alt="Bungalow"><br>Rs. 2 Cr<br>Makhmalabad<br><a href="View Details</a></td>
+      <td><img src="https://placehold.co/180x120" alt="Penthouse"><br>Rs. 1.5 Cr<br>Indira Nagar<br><a href="#">View Details</a></td>
+    </tr>
+  </table>
+</section>
+
+<section>
+  <h2>Floor Plan and Gallery</h2>
+  <figure>
+    <img src="https://placehold.co/300x200" alt="Floor plan">
+    <figcaption>Floor plan</figcaption>
+  </figure>
+  <figure>
+    <img src="https://placehold.co/300x200" alt="Living room">
+    <figcaption>Living room</figcaption>
+  </figure>
+  <img src="https://placehold.co/300x200" alt="Kitchen">
+  <figcaption>Kitchen</figcaption>
+</figure>
+    <img src="https://placehold.co/300x200" alt="Balcony">
+    <figcaption>Balcony</figcaption>
+  </figure>
+</section>
+
+<section>
+  <h2>Video Tour</h2>
+  <video width="400" controls autoplay="no">
+    <source src="tour.mp4" type="video/mp4">
+  </video>
+</section>
+
+<section id="enquiry">
+  <h2>Enquiry</h2>
+  <form action="/enquiry" method="post">
+    <label for="n">Name</label>
+    <input type="text" id="n" name="name"><br>
+    <label for="e">Email</label>
+    <input type="email" id="e" name="email"><br>
+    <label for="p">Phone</label>
+    <input type="tel" id="p" name="phone"><br>
+    <label for="prop">Property</label>
+    <select id="prop" name="prop">
+      <option>Featured 3 BHK</option>
+      <option>2 BHK flat</option>
+    </select><br>
+    Contact me by:
+    <input type="radio" name="contact" value="call"> Call
+    <input type="radio" name="contact" value="email"> Email
+    <input type="radio" name="contact" value="wa"> WhatsApp<br>
+    <label for="b">Budget</label>
+    <input type="number" id="b" name="budget" step="abc"><br>
+    <label for="m">Message</label><br>
+    <textarea id="m" name="msg" rows="3" cols="30"></textarea><br>
+    <input type="submit" value="Send"> <input type="reset" value="Reset">
+  </form>
+</section>
+
+<aside>
+  <h3>Agent</h3>
+  <p>Ravi Kulkarni<br>Phone: 98900 11223</p>
+  <h3>Mortgage Tips</h3>
+  <ul>
+    <li>Compare interest rates</li>
+    <li>Check your credit score</li>
+  </ul>
+  <h3>Recently Viewed</h3>
+  <ul>
+    <li>2 BHK flat</li>
+    <li>Villa</li>
+  </ul>
+  </aside>
+</main>
+
+<footer>
+  <address>HomeNest Realty, Canada Corner, Nashik</address>
+  <p><a href="#">Terms</a> | <a href="#">Privacy</a> | <a href="#">Careers</a></p>
+  <center><p>&copy; 2026 HomeNest</p></center>
+</footer>
+</body>
+</html>
